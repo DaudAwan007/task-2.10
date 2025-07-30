@@ -1,7 +1,7 @@
-const product= {
-    title: "ball pen",
-    rating:4,
-    price: 10,
-    Offer: 5
+const profile= {
+    Name: "Daud Awan",
+    isfollow: true,
+    followers: 233,
+    follows: 321,
 }
-console.log(product)
+console.log (typeof profile["Name"])
